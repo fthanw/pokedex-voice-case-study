@@ -1,0 +1,15 @@
+# Figures the scripts write
+OUTPUT/*.png
+
+# udpipe language model the R script downloads on first run (about 16 MB)
+*.udpipe
+
+# R and Jupyter working files
+.Rhistory
+.RData
+.Rproj.user/
+SCRIPTS/01_clean_and_tfidf.md
+SCRIPTS/01_clean_and_tfidf.html
+SCRIPTS/01_clean_and_tfidf_files/
+.ipynb_checkpoints/
+__pycache__/
