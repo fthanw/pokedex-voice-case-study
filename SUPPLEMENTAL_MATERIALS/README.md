@@ -2,15 +2,17 @@
 
 ## The two printed sources
 
-These two are in the printed case study folder. Read them before you run the notebook.
+These two are in the printed case study folder. Read them before you run the notebook. Each PDF is a condensed summary of the original, written for this case study, with the original linked at the top. A shaded box at the end of each connects the source to this case study; that box is not from the source. Read the originals for the full text, figures, and code.
 
 **1. Explainer: "What is hierarchical clustering?"** (`01_explainer_hierarchical_clustering.pdf`)
-J. Noble, IBM Think, August 5, 2024. https://www.ibm.com/think/topics/hierarchical-clustering
+Summary of J. Noble, "What is hierarchical clustering?," IBM Think, August 5, 2024.
+Original: https://www.ibm.com/think/topics/hierarchical-clustering
 
-A plain language tour of hierarchical clustering: how merging works from the bottom up, what average linkage means, and how to read a dendrogram and decide where to cut it. Skim the formulas in the linkage section; the ideas around them are what matter for this case study.
+A plain language tour of hierarchical clustering: how merging works from the bottom up, the main linkage methods including average linkage, and how to read a dendrogram and decide where to cut it.
 
 **2. Technical: "Analyzing word and document frequency: tf-idf"** (`02_technical_tfidf.pdf`)
-Chapter 3 of J. Silge and D. Robinson, *Text Mining with R: A Tidy Approach*. https://www.tidytextmining.com/tfidf.html
+Summary of Chapter 3 of J. Silge and D. Robinson, *Text Mining with R: A Tidy Approach*.
+Original: https://www.tidytextmining.com/tfidf.html
 
 Explains term frequency, inverse document frequency, and TF-IDF using Jane Austen's novels as the documents. It uses the same `tidytext` package and the same `bind_tf_idf()` function as `SCRIPTS/01_clean_and_tfidf.Rmd`. In this case study, each Pokémon type plays the role of one novel.
 

@@ -10,7 +10,7 @@ A DS 4002 case study for second year UVA students, created by Ethan Wang. It is 
 
 1. Read `Hook.pdf` for the scenario.
 2. Read `Rubric.pdf` for the task and how you will know you have succeeded.
-3. Read the two sources described in `SUPPLEMENTAL_MATERIALS/README.md`, and keep `SUPPLEMENTAL_MATERIALS/glossary.md` open as you work.
+3. Read the two source summaries in `SUPPLEMENTAL_MATERIALS/` (each links to its original), and keep `SUPPLEMENTAL_MATERIALS/glossary.md` open as you work.
 4. Follow the steps below.
 
 ## Repository map
@@ -34,8 +34,10 @@ pokedex-voice-case-study/
 │   ├── 02_cluster_and_profile.ipynb    # Step 2 (Python): clusters and profiles your type
 │   └── requirements.txt                # Python packages
 ├── SUPPLEMENTAL_MATERIALS/
-│   ├── README.md                       # The two printed sources and further reading
-│   └── glossary.md                     # Plain language definitions of every method term
+│   ├── README.md                                 # The two printed sources and further reading
+│   ├── 01_explainer_hierarchical_clustering.pdf  # Summary of IBM's hierarchical clustering explainer
+│   ├── 02_technical_tfidf.pdf                    # Summary of Text Mining with R, Chapter 3 (tf-idf)
+│   └── glossary.md                               # Plain language definitions of every method term
 └── OUTPUT/                             # Starts empty; both scripts save figures here
 ```
 
@@ -113,7 +115,7 @@ In each word matrix, a row is a type (or generation), a column is a word root, a
 * The R script was written by Caroline Clippinger for the original project. Only its file paths and header note were changed for this case study.
 * The notebook is adapted from the original project's analysis notebook, reorganized for a first time reader with decision points added.
 * The original project lives at [github.com/Thieron/DS-4002-group-01](https://github.com/Thieron/DS-4002-group-01) (folder `project1`).
-* The hook, rubric, glossary, and README were written by Ethan Wang for DS 4002 (instructor: Loreto Alonzi).
+* The hook, rubric, glossary, source summaries, and README were written by Ethan Wang for DS 4002 (instructor: Loreto Alonzi).
 
 ## References
 
